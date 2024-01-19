@@ -3,4 +3,5 @@ Inhoudsopgave:
 * [We love web Ischa Gast](https://github.com/zoepje/we-love-web-notes/wiki/2.-We-love-web-Ischa-Gast)
 * [NL Design system](https://github.com/zoepje/we-love-web-notes/wiki/3.-NL-Design-system)
 * [CSS animaties](https://github.com/zoepje/we-love-web-notes/wiki/4.-CSS-(animations))
+* [Accessibility](https://github.com/zoepje/we-love-web-notes/wiki/5.-Accessibility-Fenna-de-Wilde)
 * [Mijn reflectie 28 nov 2023](https://github.com/zoepje/we-love-web-notes/wiki/Mijn-reflectie-28-nov-2023)
