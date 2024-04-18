@@ -4,4 +4,5 @@ Inhoudsopgave:
 * [NL Design system](https://github.com/zoepje/we-love-web-notes/wiki/3.-NL-Design-system)
 * [CSS animaties](https://github.com/zoepje/we-love-web-notes/wiki/4.-CSS-(animations))
 * [Accessibility](https://github.com/zoepje/we-love-web-notes/wiki/5.-Accessibility-Fenna-de-Wilde)
+* [Computational Design](https://github.com/zoepje/we-love-web-notes/wiki/6.-Computational-Design)
 * [Mijn reflectie 28 nov 2023](https://github.com/zoepje/we-love-web-notes/wiki/Mijn-reflectie-28-nov-2023)
