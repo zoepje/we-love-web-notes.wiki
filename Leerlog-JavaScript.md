@@ -31,3 +31,13 @@
 * The + operator is used to add 2 numbers
 * The + operator is used to concatenate 2 strings
 * You can rewrite the `name = name +` in a shorter way using the `+=` operator: `name += " Blue"`
+
+### Template strings
+* A template string is a string created with the backtick character: `
+* Template strings can span multiple lines
+* Template strings support interpolation with the ${variableName} syntax
+
+### Chapter recap
+
+## Numbers
+### Numbers
