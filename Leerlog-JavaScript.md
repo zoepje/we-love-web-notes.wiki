@@ -35,9 +35,17 @@
 ### Template strings
 * A template string is a string created with the backtick character: `
 * Template strings can span multiple lines
-* Template strings support interpolation with the ${variableName} syntax
-
-### Chapter recap
+* Template strings support interpolation with the `${variableName}` syntax
 
 ## Numbers
 ### Numbers
+* Convert from a number to string: `value.toString()`
+* `NaN` stands for Not a Number
+* `NaN` is often a sign of a bug.
+
+### Convert string to number
+* Convert from string to number `Number.parseInt(value, 10)`.
+* `Number.parseInt()` is the name of the function you're calling.
+* 10 is the radix which you should specify.
+* Make sure to always specify the radix to avoid unpleasant surprises.
+
