@@ -49,3 +49,8 @@
 * 10 is the radix which you should specify.
 * Make sure to always specify the radix to avoid unpleasant surprises.
 
+### Operations
+* The remainder operator (%) returns the division remainder between 2 numbers.
+* While there are some other methods you could call on numbers, they are not very commonly used. What is commonly used, however, is the `Math` object which contains methods such as `min()`, `max()`, `round()`, etc.
+
+## Variables 
