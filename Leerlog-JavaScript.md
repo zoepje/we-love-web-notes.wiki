@@ -19,3 +19,15 @@
 * The index starts at 0. So the first character is index 0.
 * You can combine it with the length of a string to get another character in another position.
 * The `.at()` method allows you to read a character at an index (which can also be negative).
+
+### Substrings
+* A substring is a part or a portion of a string.
+* `string.substring(indexStart, indexEnd)` is used to return a portion of the string.
+* `indexStart`: the position of the first character you'd like to include.
+* `indexEnd`: the position of the first character you'd like to ignore.
+* The `indexEnd` argument is optional which means you can leave it out.
+
+### Plus operator
+* The + operator is used to add 2 numbers
+* The + operator is used to concatenate 2 strings
+* You can rewrite the `name = name +` in a shorter way using the `+=` operator: `name += " Blue"`
