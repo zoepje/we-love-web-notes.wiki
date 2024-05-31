@@ -60,3 +60,6 @@
 * Variables declared with `const` are not constant. We will see why later in this course.
 * Variables declared with `const` cannot be re-assigned so you cannot have the `=` next to that variable name after declaring it.
 * If you see `var`, it's from the old version of JavaScript. You can convert it to `let` (sometimes `const` if the variable is not re-assigned).
+
+## Conditions
+### Conditions
